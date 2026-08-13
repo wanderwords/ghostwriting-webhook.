@@ -1,0 +1,9 @@
+{
+  "name": "ghostwriting-roadmap-webhook",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Paystack webhook that emails the ghostwriting roadmap PDF after a verified payment.",
+  "engines": {
+    "node": ">=18"
+  }
+}
